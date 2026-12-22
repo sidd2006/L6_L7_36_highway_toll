@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 450" width="1040" height="450" role="img" aria-labelledby="title desc">
+  <title id="title">Example toll calculation for a two-axle car</title>
+  <desc id="desc">The base toll of 100 increases by 25 during peak time. A FASTag discount of 12.50 brings the total to 112.50. A two-axle ambulance is exempt.</desc>
+  <rect width="1040" height="450" fill="#f5f8fa"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#142f45">
+    <text x="32" y="48" font-size="30" font-weight="700">What does a two-axle car pay?</text>
+    <text x="1008" y="45" font-size="16" font-weight="700" fill="#086950" text-anchor="end" letter-spacing="2">LAB 6  /  WORKED EXAMPLE</text>
+    <path d="M32 68H1008" stroke="#c8dce2" stroke-width="2"/>
+    <rect x="32" y="94" width="541" height="236" fill="#dceef5" rx="18"/>
+    <circle cx="100" cy="150" r="30" fill="#f2be52"/>
+    <path d="M32 257 Q89 185 171 206 T309 221 T465 235 Q527 193 573 227 V300H32Z" fill="#98c6b3"/>
+    <path d="M32 272 Q135 212 236 255 T436 249 Q523 223 573 256 V308H32Z" fill="#5da48a"/>
+    <path d="M32 300H573V342Q573 357 557 357H48Q32 357 32 342Z" fill="#425e74"/>
+    <path d="M32 302H573" stroke="#294258" stroke-width="7"/>
+    <path d="M47 338H559" stroke="#ecf4f7" stroke-width="4" stroke-dasharray="31 18"/>
+    <path d="M398 157H539V302H398Z" fill="#2e4c66"/>
+    <rect x="382" y="124" width="172" height="45" rx="6" fill="#096c59"/>
+    <text x="468" y="154" font-size="23" font-weight="700" text-anchor="middle" fill="#fff">FASTag</text>
+    <rect x="411" y="183" width="113" height="60" rx="3" fill="#8ac6d7"/>
+    <path d="M435 183l-23 34v22l42-56M485 183l-40 60h16l40-60" fill="#aedbe6"/>
+    <path d="M466 183V243" stroke="#2e4c66" stroke-width="5"/>
+    <path d="M380 302H559" stroke="#e8eef2" stroke-width="12" stroke-linecap="round"/>
+    <rect x="369" y="243" width="31" height="58" rx="5" fill="#f1b952"/>
+    <rect x="375" y="234" width="20" height="22" rx="4" fill="#143b4f"/>
+    <path d="M385 246L258 140" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+    <path d="M385 246L258 140" stroke="#cf503e" stroke-width="13" stroke-dasharray="19 13"/>
+    <circle cx="385" cy="246" r="6" fill="#183147"/>
+    <rect x="407" y="251" width="71" height="28" rx="4" fill="#183448"/>
+    <circle cx="426" cy="265" r="7" fill="#4bdba5"/>
+    <circle cx="453" cy="265" r="7" fill="#52687c"/>
+    <g stroke="#196584" stroke-width="4" fill="none" stroke-linecap="round">
+      <path d="M253 219q4-11 15-12 M247 209q6-14 21-14 M239 200q10-19 28-18"/>
+    </g>
+    <ellipse cx="193" cy="317" rx="135" ry="7" fill="#314c60"/>
+    <path d="M74 251L99 242L133 209Q139 204 151 204H204Q218 204 228 213L262 242L301 250Q318 253 318 274V289Q318 295 310 295H77Q66 295 66 283V267Q66 254 74 251Z" fill="#e37935"/>
+    <path d="M107 242L139 214Q142 212 152 212H176V242Z M184 212H207Q216 212 223 218L251 242H184Z" fill="#244862"/>
+    <path d="M130 242l33-30h10l-33 30M199 242l23-23 7 5-18 18" fill="#46728c"/>
+    <path d="M74 278H311V292H72Z" fill="#b4532b"/>
+    <rect x="293" y="256" width="23" height="9" rx="4" fill="#ffe695"/>
+    <rect x="66" y="258" width="14" height="10" rx="3" fill="#a4312c"/>
+    <path d="M157 252h13m19 0h13" stroke="#a34d2b" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#1a354c"><circle cx="121" cy="292" r="26"/><circle cx="264" cy="292" r="26"/></g>
+    <g fill="#e3edf2"><circle cx="121" cy="292" r="13"/><circle cx="264" cy="292" r="13"/></g>
+    <g fill="#547088"><circle cx="121" cy="292" r="5"/><circle cx="264" cy="292" r="5"/></g>
+    <text x="32" y="395" font-size="20" font-weight="700">Peak time with FASTag</text>
+    <text x="32" y="422" font-size="18" fill="#456075">An ambulance with the same inputs pays 0.</text>
+    <rect x="603" y="94" width="405" height="328" rx="18" fill="#fff" stroke="#ccdfe3"/>
+    <text x="630" y="132" font-size="16" font-weight="700" letter-spacing="2" fill="#456075">TOLL CALCULATION</text>
+    <path d="M630 153H981M630 288H981" stroke="#d2e1e5" stroke-width="2" stroke-dasharray="7 5"/>
+    <g font-size="20">
+      <text x="630" y="188">Base for 2 axles</text><text x="981" y="188" text-anchor="end" font-weight="700">100.00</text>
+      <text x="630" y="227">Peak surcharge (25%)</text><text x="981" y="227" text-anchor="end" font-weight="700">+25.00</text>
+      <text x="630" y="266">FASTag (10% of 125)</text><text x="981" y="266" text-anchor="end" font-weight="700" fill="#087259">-12.50</text>
+    </g>
+    <rect x="622" y="307" width="367" height="92" rx="12" fill="#dcf5e9"/>
+    <text x="642" y="361" font-size="22" font-weight="700" fill="#096a55">Total toll</text>
+    <text x="971" y="369" font-size="46" fill="#076552" font-weight="700" text-anchor="end">112.50</text>
+  </g>
+</svg>

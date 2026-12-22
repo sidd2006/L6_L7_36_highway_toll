@@ -2,6 +2,10 @@
 
 A Python testing project that explores example-based tests, statement and branch coverage, and property-based fuzzing through highway-toll calculations and input parsers.
 
+[![Worked example of a peak-hour toll with FASTag and the ambulance exemption.](docs/preview.svg)](docs/preview.svg)
+
+The peak surcharge applies before the FASTag discount. [Calculation](lab6/highway_toll.py) · [Run the tests](#run-the-tests) · [Coverage report](lab6/branch_coverage_screenshot.jpeg)
+
 **Stack:** Python · pytest · coverage.py · Hypothesis
 
 ## What it demonstrates
